@@ -55,6 +55,9 @@ def main() -> None:
     # Read back what landed on disk and confirm it is exactly the word.
     assert target.read_text(encoding="utf-8") == ENTRY_WORD
     assert 1 <= len(target.read_text(encoding="utf-8")) <= 20
+    # Raw-bytes equality: the file must hold exactly the word's UTF-8
+    # bytes — a size match alone could still hide a swapped character.
+    assert target.read_bytes() == ENTRY_WORD.encode("utf-8")
     # Byte-exact: the file must hold the word and nothing else — no
     # trailing newline, no BOM, no padding, so the gate sees exactly
     # one word of 15 characters and the judge reads exactly that.
