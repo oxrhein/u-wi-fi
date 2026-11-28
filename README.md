@@ -6,9 +6,9 @@
 
 One word for your Wi-Fi:
 
-> **Borrowed**
+> **MicrowaveKiller**
 
-Why this word: the network you are on is not really yours — it is borrowed, the neighbour's signal reaching through the wall, the one you hop onto when your own router gives up. The joke lands at once, with no explaining needed: everyone has borrowed Wi-Fi, and everyone knows the quiet guilt of it. It is true to how home Wi-Fi actually behaves — flaky, shared, half yours — and it takes a surprising angle instead of reaching for the words everyone else reaches for (slow, laggy, buffering, dead). One word, spelled so a reader gets it instantly.
+Why this word: the network is fine all day until someone heats lunch, and then the microwave murders the signal mid-call. Everyone has lived this — the video freezes the second the microwave beeps, the router is blameless, the kitchen appliance is the villain. The joke lands at once, with no explaining needed: it is true to how home Wi-Fi actually behaves — flaky at the exact moment you need it, for a reason nobody expects. And it takes a surprising angle instead of reaching for the words everyone else reaches for (slow, laggy, buffering, dead): the enemy is not the router, it is the microwave. One word, spelled so a reader gets it instantly.
 
 ## Run it
 

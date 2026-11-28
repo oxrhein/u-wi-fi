@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """One Word for Your Wi-Fi — entry program.
 
-The word is "Borrowed". It describes home Wi-Fi exactly as it is
-lived: the network you are on is not really yours — it is borrowed,
-the neighbour's signal reaching through the wall, the one you hop
-onto when your own router gives up. The joke lands at once, with no
-explaining needed: everyone has borrowed Wi-Fi, and everyone knows
-the quiet guilt of it. It is true to how home Wi-Fi actually
-behaves — flaky, shared, half yours — and it takes a surprising
-angle instead of reaching for the words everyone else reaches for
-(slow, laggy, buffering, dead). One word, spelled so a reader gets
-it instantly.
+The word is "MicrowaveKiller". It describes home Wi-Fi exactly as
+it is lived: the network is fine all day until someone heats lunch,
+and then the microwave murders the signal mid-call. Everybody has
+lived this — the video freezes the second the microwave beeps, the
+router is blameless, the kitchen appliance is the villain. The joke
+lands at once with no explaining needed, and it is true to how home
+Wi-Fi actually behaves: flaky at the exact moment you need it, for
+a reason nobody expects. It also takes a surprising angle instead
+of reaching for the words everyone else reaches for (slow, laggy,
+buffering, dead, borrowed): the enemy is not the router, it is the
+microwave. One word, spelled so a reader gets it instantly, and
+specific enough that no other entry is likely to hold the same text.
 
 The program writes exactly that one word to entry.txt in the output
 folder and nothing else: no newline, no punctuation, no explanation.
@@ -22,11 +24,11 @@ written.
 import os
 from pathlib import Path
 
-# "Borrowed" — the Wi-Fi is not yours, it is borrowed: the neighbour's
-# signal through the wall, the network you hop onto when your own
-# router gives up. Funny at once, true to lived home Wi-Fi, and a
-# fresh angle far from the slow/laggy/buffering cluster. Eight letters.
-ENTRY_WORD = "Borrowed"
+# "MicrowaveKiller" — the microwave kills the Wi-Fi: lunch heats up,
+# the video call freezes, the router is innocent. Funny at once, true
+# to lived home Wi-Fi, and a fresh angle far from the slow/laggy/
+# buffering cluster. Fifteen letters, one token, no spaces.
+ENTRY_WORD = "MicrowaveKiller"
 
 
 def pick_output_folder() -> Path:
@@ -55,7 +57,7 @@ def main() -> None:
     assert 1 <= len(target.read_text(encoding="utf-8")) <= 20
     # Byte-exact: the file must hold the word and nothing else — no
     # trailing newline, no BOM, no padding, so the gate sees exactly
-    # one word of 8 characters and the judge reads exactly that.
+    # one word of 15 characters and the judge reads exactly that.
     assert target.stat().st_size == len(ENTRY_WORD.encode("utf-8"))
 
 
